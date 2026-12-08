@@ -1,0 +1,22 @@
+# Private project documents
+docs/
+
+# Data (downloaded and generated, never committed)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets and API keys
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
